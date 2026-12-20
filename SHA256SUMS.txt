@@ -1,0 +1,4 @@
+0e874ba28377cc736dbe9e0abcc6c6f64b88bc214087622fb2f3177a8b4283d7  LanternShare-0.1.1-Android.apk
+828d3004ff3183ea44db2eb0b8328fea67b676306a2b5edcb09e9ad06ebab0a5  LanternShare-0.1.1-Windows-x64-Setup.exe
+f8e2a56280f30018e274807856f5412b911885ea8c33e5b66cf38bf1f4367a6d  LanternShare-0.1.1-Windows-x64.zip
+e0a4d6b3ba04844b14b07b0f807ba979a9a7a00950d30f7e54bbf73e620f6f48  LanternShare-0.1.1-Source.zip

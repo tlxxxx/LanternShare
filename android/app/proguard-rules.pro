@@ -1,0 +1,2 @@
+-keep class dev.lanternshare.lantern_share.Core { *; }
+-keep class dev.lanternshare.lantern_share.Documents { *; }
